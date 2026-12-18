@@ -1,0 +1,18 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "FPGA Vivado Studio (FPGA 开发工作台)",
+  "description": "FPGA / Zynq 全流程侧边栏工作台：工具链自识别、参考库驱动的新建工程向导、分层时序图、无限续跑交互仿真、常驻 Vivado 综合与烧录。",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "FPGA Studio (开发工作台)",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "FPGA 工作台"
+      }
+    ]
+  }
+}

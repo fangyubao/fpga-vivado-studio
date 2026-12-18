@@ -1,0 +1,11 @@
+{
+    "mcpServers":  {
+                       "fpga-vivado-studio-mcp":  {
+                                                      "command":  "node",
+                                                      "args":  [
+                                                                   "-e",
+                                                                   "import(require(\u0027url\u0027).pathToFileURL(require(\u0027path\u0027).join(require(\u0027os\u0027).homedir(),\u0027.gemini/config/plugins/fpga-vivado-studio/sidecars/fpga_studio/mcp_server.mjs\u0027)).href)"
+                                                               ]
+                                                  }
+                   }
+}

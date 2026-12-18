@@ -1,0 +1,12 @@
+{
+  "name": "fpga-vivado-studio",
+  "displayName": "FPGA Vivado Studio (FPGA 全流程开发与仿真工作台)",
+  "version": "0.3.0",
+  "description": "面向 FPGA 与 Zynq/MPSoC 的可视化侧边栏工作台与智能体直连插件：支持自动识别本机 Vivado / Vitis / Quartus 工具链、参考库驱动的交互式新建工程向导、按模块层级生成时序图、免编译无限续跑仿真、以及常驻 Vivado Tcl 全功能综合与烧录。(Interactive FPGA/Zynq sidecar studio & MCP bridge for Vivado, Vitis, and Quartus.)",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 FPGA Vivado Studio 侧边栏工作台，查看本机识别到的 Vivado/Quartus 工具链 (Open FPGA Studio side pane)",
+    "参考我的正点原子 XCZU4EV_FPGA 资料库，帮我从零新建一个带引脚约束和仿真的 FPGA 工程 (Create new FPGA project from reference BSP/demos)",
+    "在常驻 Vivado 会话中自动适配并打开 23_top_uart_packet 工程，生成分层时序图并跑仿真 (Open & adapt project in persistent Vivado)"
+  ]
+}

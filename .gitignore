@@ -1,0 +1,6 @@
+settings.json
+.sidecar_bridge.json
+.live_workspace_state.json
+node_modules/
+*.log
+.env*
